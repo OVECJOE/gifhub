@@ -22,7 +22,7 @@
     "@supabase/storage-js": "^2.10.4",
     "@supabase/supabase-js": "^2.54.0",
     "bcryptjs": "^3.0.2",
-    "next": "15.4.6",
+    "next": "15.4.10",
     "next-auth": "^5.0.0-beta.29",
     "nodemailer": "^6.10.1",
     "prisma": "^6.13.0",
